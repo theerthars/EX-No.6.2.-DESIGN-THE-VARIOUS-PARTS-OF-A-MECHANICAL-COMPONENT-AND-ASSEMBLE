@@ -48,6 +48,8 @@ If the components do not fit properly into the slots, it can be moved into the s
 ![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
 
 ## OUTPUT:
+<img width="1916" height="977" alt="Screenshot 2026-12-05 191024" src="https://github.com/user-attachments/assets/8eba5a77-b9ab-49d4-977d-8f8a6231b2fc" />
+<img width="1912" height="972" alt="Screenshot 2026-12-06 080143" src="https://github.com/user-attachments/assets/c6e0445d-088c-4fc1-83be-ab16743d08c1" />
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
